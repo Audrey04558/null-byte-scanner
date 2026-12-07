@@ -1,6 +1,6 @@
 {
   "name": "null-byte-scanner",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Scans files for null bytes and control characters to detect binary content and encoding corruption.",
   "type": "module",
   "main": "src/index.js",
